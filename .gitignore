@@ -16,30 +16,23 @@ parts/
 sdist/
 var/
 wheels/
-pip-wheel-metadata/
-share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
 
-# Virtual environments
-venv/
-ENV/
-env/
-.venv
-.env
-
-# Testing & Coverage
+# Testing
 .pytest_cache/
 .coverage
 htmlcov/
-.tox/
 .hypothesis/
-.mypy_cache/
-.mutmut-cache
+*.cover
 
-# IDE
+# Virtual Environments
+venv/
+ENV/
+env/
+
+# IDEs
 .vscode/
 .idea/
 *.swp
@@ -47,11 +40,14 @@ htmlcov/
 *~
 .DS_Store
 
-# System & Temporary
-*.log
-temp/
-tmp/
-*.tmp
-
-# Note: reports/ and specs/ are intentionally NOT ignored
-# These contain important project evidence (mutation testing results and specification)
+# Project-specific (reports are internal, not for publication)
+reports/
+verification/
+dashboard/
+GITHUB_PREPARATION_REPORT.md
+GITHUB_PUBLISHING_INSTRUCTIONS.md
+AUDIT_SUMMARY.md
+EXECUTION_SUMMARY.md
+MUTATION_TESTING_SUMMARY.md
+VERIFIED_MUTATION_TESTING_REPORT.md
+ARCHITECTURE.md
