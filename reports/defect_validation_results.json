@@ -1,0 +1,92 @@
+{
+  "ORIGINAL": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 20,
+      "failed": 0
+    }
+  },
+  "DEFECT_001": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_002": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_003": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_004": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_005": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_006": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_007": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  },
+  "DEFECT_008": {
+    "suite_a": {
+      "passed": 31,
+      "failed": 0
+    },
+    "suite_b": {
+      "passed": 0,
+      "failed": 21
+    }
+  }
+}
